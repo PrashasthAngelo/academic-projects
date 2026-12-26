@@ -26,7 +26,15 @@ An Environmental Science research project examining forest fire risks, wildlife 
 An integrated environmental monitoring framework connecting fire alerts, burned-area assessment, wildlife-road interactions, habitat recovery and evidence-based decision-making.
 
 ## Project Website
-https://forest-guardian-sim.lovable.app/
+
+An interactive web prototype developed using Lovable to showcase the proposed environmental monitoring concept.
+
+[View Live Website – Forest Guardian](https://forest-guardian-sim.lovable.app/)
+
+## Project Report
+
+[View Detailed Project Report (PDF)](./Bandipur_WURI_Aligned_Report.pdf)
+
 
 ## Project Report
 Detailed project documentation to be added.
