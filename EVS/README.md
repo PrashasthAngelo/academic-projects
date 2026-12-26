@@ -26,7 +26,7 @@ An Environmental Science research project examining forest fire risks, wildlife 
 An integrated environmental monitoring framework connecting fire alerts, burned-area assessment, wildlife-road interactions, habitat recovery and evidence-based decision-making.
 
 ## Project Website
-Website link to be added.
+https://forest-guardian-sim.lovable.app/
 
 ## Project Report
 Detailed project documentation to be added.
