@@ -31,9 +31,7 @@ An interactive web prototype developed using Lovable to showcase the proposed en
 
 [View Live Website – Forest Guardian](https://forest-guardian-sim.lovable.app/)
 
-## Project Report
 
-[View Detailed Project Report (PDF)](./Bandipur_WURI_Aligned_Report.pdf)
 
 
 ## Project Report
